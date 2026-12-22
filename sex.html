@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>★ DxD x Prison School Alliance: The Ultimate Fanbase ★</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: #2b1438;
+      background-image: 
+        radial-gradient(#53276b 1px, transparent 1px),
+        radial-gradient(#3d1c50 1px, #2b1438 1px);
+      background-size: 32px 32px;
+      background-position: 0 0, 16px 16px;
+      font-family: "Times New Roman", Times, serif;
+      color: #22090c;
+      padding: 10px;
+    }
+
+    /* Classic Web 1.0 Beveled Borders */
+    .bevel-out {
+      border-top: 3px solid #f7e6d4;
+      border-left: 3px solid #f7e6d4;
+      border-right: 3px solid #6e141c;
+      border-bottom: 3px solid #6e141c;
+      background-color: #f3e2d0;
+    }
+
+    .bevel-in {
+      border-top: 2px solid #6e141c;
+      border-left: 2px solid #6e141c;
+      border-right: 2px solid #fff8f0;
+      border-bottom: 2px solid #fff8f0;
+      background-color: #faefe3;
+    }
+
+    /* Browser Chrome Top Bar */
+    .browser-bar {
+      background: linear-gradient(90deg, #7a121b, #a8202c);
+      color: #fff;
+      font-family: "MS Sans Serif", Tahoma, sans-serif;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 8px;
+      border: 2px outset #d9a79c;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .menu-bar {
+      background-color: #d4c4b5;
+      border-bottom: 2px groove #fff;
+      padding: 3px 10px;
+      font-family: "MS Sans Serif", Tahoma, sans-serif;
+      font-size: 12px;
+    }
+
+    .menu-bar span {
+      margin-right: 14px;
+      cursor: pointer;
+    }
+
+    .menu-bar span:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Table Layout */
+    .main-table {
+      width: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      border-collapse: separate;
+      border-spacing: 8px;
+      border: 3px ridge #c98a7d;
+      background-color: #361947;
+    }
+
+    /* Sidebars */
+    .sidebar {
+      width: 155px;
+      vertical-align: top;
+      background-color: #f0decb;
+      border: 3px ridge #b84a54;
+      padding: 6px;
+      text-align: center;
+    }
+
+    .char-box {
+      border: 2px inset #8c232c;
+      background: #fff6ed;
+      margin-bottom: 8px;
+      padding: 6px 4px;
+    }
+
+    .char-box .title {
+      font-weight: bold;
+      font-size: 13px;
+      color: #8c111b;
+    }
+
+    .char-box .sub {
+      font-size: 11px;
+      color: #4a1c40;
+      font-style: italic;
+    }
+
+    /* 88x31 Web 1.0 Buttons */
+    .badge-88x31 {
+      display: block;
+      width: 125px;
+      margin: 5px auto;
+      padding: 4px 2px;
+      font-family: "Courier New", monospace;
+      font-size: 10px;
+      font-weight: bold;
+      text-decoration: none;
+      border: 2px outset #ffffff;
+      color: #ffffff;
+      cursor: pointer;
+    }
+
+    .b-red { background: #9c1421; }
+    .b-gold { background: #a87914; color: #fffbe6; }
+    .b-purple { background: #4f1d69; }
+    .b-dark { background: #262626; }
+    .b-blue { background: #1d4e7a; }
+
+    /* Center Header */
+    .site-header {
+      text-align: center;
+      padding: 8px;
+    }
+
+    .site-header h1 {
+      font-size: 28px;
+      color: #ffd166;
+      text-shadow: 2px 2px 0px #8c111b, -1px -1px 0px #000;
+      letter-spacing: 1px;
+      margin-bottom: 6px;
+    }
+
+    .marquee-strip {
+      background-color: #4a192c;
+      color: #ffe5b4;
+      border: 2px inset #c98a7d;
+      padding: 4px;
+      font-family: "Courier New", monospace;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .html-tag-deco {
+      color: #ffd166;
+      font-family: "Courier New", monospace;
+      font-size: 13px;
+      margin-top: 5px;
+      font-weight: bold;
+    }
+
+    /* 6-Card Grid Table */
+    .cards-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 10px;
+    }
+
+    .card {
+      width: 33.33%;
+      vertical-align: top;
+      padding: 0;
+    }
+
+    .card-header {
+      background: linear-gradient(90deg, #8c111b, #b52430, #8c111b);
+      color: #ffea9f;
+      text-align: center;
+      font-weight: bold;
+      font-size: 13px;
+      padding: 5px;
+      border-bottom: 2px solid #590a10;
+      letter-spacing: 0.5px;
+    }
+
+    .card-body {
+      padding: 10px;
+      font-size: 13px;
+    }
+
+    /* Card 1: Roster */
+    .tag-pill {
+      display: inline-block;
+      background: #e6c6b8;
+      border: 1px outset #fff;
+      padding: 2px 7px;
+      margin: 2px;
+      font-size: 11px;
+      font-weight: bold;
+      color: #4a0e17;
+    }
+
+    .role-list {
+      list-style: none;
+      margin-top: 8px;
+    }
+
+    .role-list li {
+      margin: 5px 0;
+      font-size: 13px;
+    }
+
+    /* Card 2: Stats Bars */
+    .bar-chart {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      height: 110px;
+      padding: 8px;
+      margin-bottom: 8px;
+    }
+
+    .bar {
+      width: 6%;
+      border: 1px solid #3a080c;
+    }
+
+    .btn-90s {
+      width: 48%;
+      padding: 5px;
+      font-family: "MS Sans Serif", Tahoma, sans-serif;
+      font-size: 11px;
+      font-weight: bold;
+      background: #e3ccb8;
+      border: 2px outset #fff;
+      cursor: pointer;
+    }
+
+    .btn-90s:active {
+      border-style: inset;
+    }
+
+    /* Card 3: MIDI Player */
+    .midi-box {
+      background: #9e222c;
+      color: #fff;
+      padding: 8px;
+      border: 2px inset #540b11;
+    }
+
+    .midi-controls button {
+      background: #e3ccb8;
+      border: 2px outset #fff;
+      padding: 3px 8px;
+      font-weight: bold;
+      cursor: pointer;
+      margin-right: 3px;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #540b11;
+      border: 1px inset #fff;
+      margin: 10px 0 4px 0;
+      position: relative;
+    }
+
+    .progress-fill {
+      width: 38%;
+      height: 100%;
+      background: #f5d0a9;
+    }
+
+    /* Card 4: Schedule */
+    .cal-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: center;
+      font-size: 11px;
+      margin-bottom: 8px;
+    }
+
+    .cal-table th, .cal-table td {
+      border: 1px solid #8c232c;
+      padding: 3px;
+      background: #fff7ef;
+    }
+
+    .cal-table td.active-day {
+      background: #9c1421;
+      color: #fff;
+      font-weight: bold;
+    }
+
+    .search-90s {
+      width: 100%;
+      padding: 4px;
+      border: 2px inset #8c232c;
+      background: #fff;
+      font-family: "Courier New", monospace;
+      font-size: 11px;
+      margin-bottom: 8px;
+    }
+
+    /* Card 5: Boosted Gear Rank */
+    .big-score {
+      font-size: 32px;
+      font-weight: bold;
+      color: #9c1421;
+    }
+
+    .sacred-gear-emblem {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #38b000 25%, #ffd166 30%, #9c1421 70%);
+      border: 4px outset #ffd166;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-weight: bold;
+      font-size: 11px;
+      text-align: center;
+      box-shadow: 2px 2px 0 #000;
+    }
+
+    /* Card 6: Underground Terminal */
+    .terminal-box {
+      background-color: #120914;
+      color: #52ff74;
+      font-family: "Courier New", Courier, monospace;
+      font-size: 11px;
+      padding: 8px;
+      border: 3px inset #7a6b63;
+      line-height: 1.4;
+      margin-bottom: 8px;
+    }
+
+    .footer-webring {
+      text-align: center;
+      color: #ffe5b4;
+      font-size: 13px;
+      padding: 6px;
+    }
+
+    .footer-webring a {
+      color: #7cc6fe;
+      margin: 0 6px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Netscape Browser Top Frame -->
+  <div class="browser-bar">
+    <span>Netscape Navigator 4.08 - [DxD x Prison School Alliance]</span>
+    <span>[ _ ] [ □ ] [ X ]</span>
+  </div>
+  <div class="menu-bar">
+    <span><u>F</u>ile</span>
+    <span><u>E</u>dit</span>
+    <span><u>V</u>iew</span>
+    <span><u>G</u>o</span>
+    <span><u>B</u>ookmarks</span>
+    <span><u>T</u>able</span>
+    <span><u>H</u>elp</span>
+  </div>
+
+  <!-- Main Web 1.0 Table Layout -->
+  <table class="main-table">
+    <tr>
+      <!-- LEFT SIDEBAR: High School DxD Roster -->
+      <td class="sidebar">
+        <div class="char-box">
+          <div class="title">♛ Rias Gremory</div>
+          <div class="sub">King • Crimson Princess</div>
+        </div>
+        <div class="char-box">
+          <div class="title">♕ Akeno Himejima</div>
+          <div class="sub">Queen • Priestess</div>
+        </div>
+        <div class="char-box">
+          <div class="title">♖ Koneko Toujou</div>
+          <div class="sub">Rook • Nekoshou</div>
+        </div>
+        <div class="char-box">
+          <div class="title">♗ Asia Argento</div>
+          <div class="sub">Bishop • Twilight Healing</div>
+        </div>
+        <div class="char-box">
+          <div class="title">♙ Issei Hyoudou</div>
+          <div class="sub">Pawn • Red Dragon</div>
+        </div>
+        <div style="font-size: 11px; font-weight: bold; color: #7a121b; margin-top: 8px;">
+          ♟ GREMORY PEERAGE ♟
+        </div>
+      </td>
+
+      <!-- CENTER CONTENT -->
+      <td style="vertical-align: top;">
+        <div class="site-header">
+          <h1>★ DxD x Prison School Alliance: The Ultimate Fanbase ★</h1>
+          <div class="marquee-strip">
+            <marquee behavior="scroll" direction="left">
+              WELCOME TO THE KUOH ACADEMY &amp; HACHIMITSU PRISON FAN SITE • BEST VIEWED IN NETSCAPE 4.0 AT 800x600 • [UNDER CONSTRUCTION]
+            </marquee>
+          </div>
+          <div class="html-tag-deco">&lt;table border="3" cellpadding="5"&gt;</div>
+        </div>
+
+        <!-- 6-Card Grid -->
+        <table class="cards-table">
+          <!-- ROW 1 -->
+          <tr>
+            <!-- CARD 1: KUOH PREVIEW & ROSTER -->
+            <td class="card bevel-out">
+              <div class="card-header">★ KUOH PREVIEW &amp; ROSTER ★</div>
+              <div class="card-body">
+                <div>
+                  <span class="tag-pill">Rias</span>
+                  <span class="tag-pill">Akeno</span>
+                  <span class="tag-pill">Koneko</span>
+                  <span class="tag-pill">Asia</span>
+                  <span class="tag-pill">Issei</span>
+                  <span class="tag-pill">Gremory Clan</span>
+                </div>
+                <ul class="role-list">
+                  <li><input type="checkbox" checked> Club President</li>
+                  <li><input type="checkbox" checked> Vice President</li>
+                  <li><input type="checkbox"> Rook</li>
+                  <li><input type="checkbox"> Bishop</li>
+                </ul>
+              </div>
+            </td>
+
+            <!-- CARD 2: SACRED GEAR & PRISON STATS -->
+            <td class="card bevel-out">
+              <div class="card-header">★ SACRED GEAR &amp; PRISON STATS ★</div>
+              <div class="card-body">
+                <div class="bar-chart bevel-in">
+                  <div class="bar" style="height: 25%; background: #4f1d69;"></div>
+                  <div class="bar" style="height: 35%; background: #4f1d69;"></div>
+                  <div class="bar" style="height: 45%; background: #9c1421;"></div>
+                  <div class="bar" style="height: 40%; background: #d49b27;"></div>
+                  <div class="bar" style="height: 55%; background: #9c1421;"></div>
+                  <div class="bar" style="height: 65%; background: #4f1d69;"></div>
+                  <div class="bar" style="height: 60%; background: #d49b27;"></div>
+                  <div class="bar" style="height: 75%; background: #9c1421;"></div>
+                  <div class="bar" style="height: 85%; background: #d49b27;"></div>
+                  <div class="bar" style="height: 98%; background: #9c1421;"></div>
+                </div>
+                <p style="font-size: 12px; margin-bottom: 8px;">
+                  Data volume: 10,450 points accrued, showing 15% power optimization.
+                </p>
+                <div style="display: flex; justify-content: space-between;">
+                  <button class="btn-90s" onclick="alert('Loading Stats...')">STATS</button>
+                  <button class="btn-90s" onclick="alert('BOOSTO!!')">BOOSTED GEAR</button>
+                </div>
+              </div>
+            </td>
+
+            <!-- CARD 3: DXD x PRISON SCHOOL OST PLAYER -->
+            <td class="card bevel-out">
+              <div class="card-header">★ DXD x PRISON SCHOOL OST PLAYER ★</div>
+              <div class="card-body">
+                <div class="midi-box">
+                  <div style="font-weight: bold; font-size: 13px;">Kuoh &amp; Hachimitsu OST</div>
+                  <div style="font-size: 11px; color: #ffd166; margin-bottom: 8px;">Remix (MIDI) • Winamp Plugin</div>
+                  <div class="midi-controls">
+                    <button>|&lt;&lt;</button>
+                    <button>||</button>
+                    <button>&gt;&gt;|</button>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill"></div>
+                  </div>
+                  <div style="display: flex; justify-content: space-between; font-size: 10px; font-family: monospace;">
+                    <span>13:39</span>
+                    <span>1:30:00</span>
+                  </div>
+                </div>
+                <div style="text-align: right; margin-top: 8px;">
+                  <a href="#guestbook" style="color: #1d4e7a; font-size: 12px;">✎ Sign My Guestbook!</a>
+                </div>
+              </div>
+            </td>
+          </tr>
+
+          <!-- ROW 2 -->
+          <tr>
+            <!-- CARD 4: CLUB SCHEDULE & EVENTS -->
+            <td class="card bevel-out">
+              <div class="card-header">★ CLUB SCHEDULE &amp; EVENTS ★</div>
+              <div class="card-body">
+                <table class="cal-table">
+                  <tr>
+                    <th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th><th>Sun</th>
+                  </tr>
+                  <tr>
+                    <td>12</td><td>13</td><td class="active-day">14</td><td>15</td><td>16</td><td>17</td><td>18</td>
+                  </tr>
+                </table>
+                <input type="text" class="search-90s" placeholder="Search for events...">
+                <div class="bevel-in" style="padding: 6px;">
+                  <div style="font-weight: bold; color: #8c111b;">Occult Research Club Meeting</div>
+                  <div style="font-size: 11px; margin: 3px 0;">Weekly strategy review with Gremory team</div>
+                  <div>
+                    <span class="tag-pill">Rias</span>
+                    <span class="tag-pill">Akeno</span>
+                    <span class="tag-pill">Asia</span>
+                  </div>
+                </div>
+              </div>
+            </td>
+
+            <!-- CARD 5: CLUB RANKING / BOOSTED POWER -->
+            <td class="card bevel-out">
+              <div class="card-header">★ CLUB RANKING / BOOSTED POWER ★</div>
+              <div class="card-body">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <div>
+                    <div style="font-size: 12px; font-weight: bold;">System Power:</div>
+                    <div style="font-size: 15px; font-weight: bold; color: #4f1d69;">Boosted Gear Rank</div>
+                    <div><span class="big-score">91</span> <span style="font-size: 16px;">/ 100</span></div>
+                  </div>
+                  <div class="sacred-gear-emblem">
+                    RED<br>DRAGON
+                  </div>
+                </div>
+                <hr style="margin: 8px 0; border: 1px inset #fff;">
+                <div style="font-size: 12px;">Recent Activity: <strong>91 / 100</strong></div>
+                <div style="font-size: 11px; color: #590a10; margin-top: 4px;">
+                  Rias • Akeno • Issei • Kiyoshi
+                </div>
+              </div>
+            </td>
+
+            <!-- CARD 6: UNDERGROUND TERMINAL & ALERTS -->
+            <td class="card bevel-out">
+              <div class="card-header">★ UNDERGROUND TERMINAL / GUESTBOOK ★</div>
+              <div class="card-body">
+                <div class="terminal-box" id="guestbook">
+                  <div>[issei@kuoh-academy ~]$ neofetch</div>
+                  <div style="color: #ffd166;">OS: Kuoh Linux v1.0</div>
+                  <div>Club: Occult Research</div>
+                  <br>
+                  <div>[student@hachimitsu-prison ~]$ sudo pacman -Syu dxd prison</div>
+                  <div>:: Synchronizing databases... Done!</div>
+                </div>
+                <div class="bevel-in" style="padding: 6px; font-size: 12px;">
+                  <div>✉ There are <strong>9</strong> new messages</div>
+                  <div style="color: #1b6e26; margin-top: 3px;">✔ Verification completed &nbsp;|&nbsp; <a href="mailto:admin@kuoh-hachimitsu.net">Email Me</a></div>
+                </div>
+              </div>
+            </td>
+          </tr>
+        </table>
+
+        <!-- Webring Footer -->
+        <div class="footer-webring">
+          Webring: <a href="#">◄ PREV</a> | <a href="#">RANDOM</a> | <a href="#">NEXT ►</a>
+        </div>
+      </td>
+
+      <!-- RIGHT SIDEBAR: Prison School & Web 1.0 Badges -->
+      <td class="sidebar">
+        <div class="char-box">
+          <div class="title">⛓ Meiko Shiraki</div>
+          <div class="sub">Underground Council VP</div>
+        </div>
+        <div class="char-box">
+          <div class="title">⛓ Mari Kurihara</div>
+          <div class="sub">Council President</div>
+        </div>
+        <div class="char-box">
+          <div class="title">⛓ Kiyoshi Fujino</div>
+          <div class="sub">Prisoner #1</div>
+        </div>
+
+        <hr style="margin: 8px 0; border: 1px ridge #8c232c;">
+
+        <!-- 88x31 Classic Web Badges -->
+        <a class="badge-88x31 b-red" href="#">I ♥ DXD</a>
+        <a class="badge-88x31 b-purple" href="#">KUOH ACADEMY</a>
+        <a class="badge-88x31 b-gold" href="#">HACHIMITSU</a>
+        <a class="badge-88x31 b-dark" href="#">OCCULT CLUB</a>
+        <a class="badge-88x31 b-red" href="#">BOOSTED GEAR</a>
+        <a class="badge-88x31 b-dark" href="#">PRISON SCHOOL</a>
+        <a class="badge-88x31 b-blue" href="#">MADE WITH NOTEPAD</a>
+        <a class="badge-88x31 b-purple" href="#">NETSCAPE NOW!</a>
+        <a class="badge-88x31 b-gold" href="#">WINAMP MIDI</a>
+      </td>
+    </tr>
+  </table>
+
+</body>
+</html>
